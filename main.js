@@ -54,6 +54,34 @@
     co.observe(n);
   });
 
+
+  /* Nav shrink on scroll */
+  var nav = d.querySelector('.nav');
+  function onScroll() { if (nav) nav.classList.toggle('nav--scrolled', window.scrollY > 40); }
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* Timeline: light up dots, grow the gold progress line */
+  var tl = d.querySelector('.timeline');
+  if (tl) {
+    var items = tl.querySelectorAll('.timeline-item');
+    var prog = d.createElement('div'); prog.className = 'timeline-progress'; tl.appendChild(prog);
+    function tlUpdate() {
+      var r = tl.getBoundingClientRect(), mid = window.innerHeight * 0.6;
+      prog.style.height = Math.max(0, Math.min(r.height, mid - r.top)) + 'px';
+      items.forEach(function (it) { if (it.getBoundingClientRect().top < mid) it.classList.add('lit'); });
+    }
+    tlUpdate(); window.addEventListener('scroll', tlUpdate, { passive: true }); window.addEventListener('resize', tlUpdate);
+  }
+
+  /* Cursor spotlight on cards (desktop) */
+  d.addEventListener('pointermove', function (e) {
+    var c = e.target.closest && e.target.closest('.edu-card,.cert-card,.achievement-card,.testimonial-card,.audience-card,.timeline-card');
+    if (!c) return;
+    var r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  });
+
   /* Footer quote */
   var quotes = [
     ['The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn.', 'Alvin Toffler'],

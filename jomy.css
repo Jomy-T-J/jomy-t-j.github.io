@@ -1,0 +1,25 @@
+/* jomy.css - page-specific additions */
+.hero-kicker{letter-spacing:.02em}
+.metric-card .metric-value{color:var(--color-gold)}
+.cert-card--new{border-color:rgba(201,168,76,.45)}
+.cert-new{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-gold);background:var(--color-gold);border-radius:999px;padding:3px 10px}
+.testimonial-linkedin{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--color-gold);font-weight:600}
+.testimonial-linkedin:hover{color:var(--color-gold-light)}
+.cert-card .testimonial-linkedin{margin-top:auto}
+.testi-note{font-size:.9rem;color:var(--color-muted);max-width:760px;margin-bottom:40px;padding:14px 18px;border-left:3px solid var(--color-gold);background:rgba(201,168,76,.05);border-radius:0 var(--radius) var(--radius) 0}
+.testi-block{margin-bottom:56px}
+.testi-sub{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-gold);margin-bottom:4px}
+.testi-title{font-family:var(--font-display);font-size:1.3rem;font-weight:600;margin-bottom:20px}
+.testimonial-card{padding:28px;display:flex;flex-direction:column;gap:16px}
+.testimonial-quote-icon{color:var(--color-gold);font-size:1.6rem;opacity:.6}
+.testimonial-preview{color:var(--color-muted);font-size:.94rem;line-height:1.85;font-style:italic;flex:1}
+.testimonial-footer{border-top:1px solid var(--color-border);padding-top:14px;display:flex;flex-direction:column;gap:4px}
+.testimonial-name{font-family:var(--font-display);font-weight:600}
+.testimonial-role{font-size:.8rem;color:var(--color-gold)}
+.testimonial-shot{padding:12px;align-items:center;justify-content:center}
+.testimonial-shot img{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:10px}
+.writing-stack{display:flex;flex-direction:column;gap:24px;max-width:880px}
+.writing-title{font-family:var(--font-display);font-size:1.1rem;font-weight:600;line-height:1.45;margin-bottom:8px}
+.writing-meta{font-size:.88rem;color:var(--color-muted);line-height:1.7}
+.writing-links{margin-top:16px}
+.res-card .res-format-badge+.res-format-badge{opacity:.85}
