@@ -1,19 +1,9 @@
-/* theme.css - gold-tech polish, theme toggle, motion. Loaded last. */
-:root{--ease-out:cubic-bezier(.22,1,.36,1)}
-body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(600px 400px at 85% -5%,rgba(212,178,90,.10),transparent 70%),radial-gradient(500px 400px at 0% 40%,rgba(94,231,255,.05),transparent 70%)}
-:root[data-theme="light"] body::before{background:radial-gradient(600px 400px at 85% -5%,rgba(201,168,76,.16),transparent 70%)}
-.hero-name,.page-hero-title span{background:linear-gradient(115deg,#f6e3a6,#d4b25a 45%,#b8862f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-:root[data-theme="light"] .hero-name,:root[data-theme="light"] .page-hero-title span{background:linear-gradient(115deg,#b8862f,#8a6a12 55%,#5e470a);-webkit-background-clip:text;background-clip:text}
-.achievement-card::before,.cert-card::before,.testimonial-card::before,.res-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--color-gold),var(--color-gold-light),var(--color-gold),transparent);opacity:0;transition:opacity .3s}
-.achievement-card:hover::before,.cert-card:hover::before,.testimonial-card:hover::before,.res-card:hover::before{opacity:1}
-@media(hover:hover) and (pointer:fine){.edu-card::after,.cert-card::after,.achievement-card::after,.testimonial-card::after,.audience-card::after,.timeline-card::after{content:'';position:absolute;inset:0;border-radius:inherit;opacity:0;pointer-events:none;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(201,168,76,.12),transparent 65%);transition:opacity .3s}
-.edu-card:hover::after,.cert-card:hover::after,.achievement-card:hover::after,.testimonial-card:hover::after,.audience-card:hover::after,.timeline-card:hover::after{opacity:1}}
-/* theme toggle: shows the icon of the theme you will switch TO */
-.theme-toggle{width:38px;height:38px;border-radius:50%;border:1px solid var(--color-border);display:inline-flex;align-items:center;justify-content:center;color:var(--color-gold);transition:.25s}
-.theme-toggle:hover{background:rgba(201,168,76,.12);border-color:var(--color-gold)}
+/* theme.css - theme toggle, polish, reduced motion */
+.theme-toggle{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);display:inline-flex;align-items:center;justify-content:center;color:var(--accent)}
+.theme-toggle:hover{background:var(--accent-soft);border-color:var(--accent-line)}
 .theme-icon-moon{display:none}
-:root[data-theme="light"] .theme-icon-sun{display:none}
-:root[data-theme="light"] .theme-icon-moon{display:inline-block}
-:root[data-theme="light"] .nav-dropdown-menu{box-shadow:0 8px 28px rgba(120,90,20,.15)}
-@view-transition{navigation:auto}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important}html{scroll-behavior:auto}.fade-up,.fade-left,.fade-right,.scale-in{opacity:1!important;transform:none!important}@view-transition{navigation:none}}
+:root[data-theme="light"] .theme-icon-sun{display:none}:root[data-theme="light"] .theme-icon-moon{display:inline-block}
+::selection{background:var(--accent);color:var(--on-accent)}
+@media(hover:hover) and (pointer:fine){.edu-card::after,.cert-card::after,.achievement-card::after,.testimonial-card::after,.audience-card::after,.timeline-card::after{content:'';position:absolute;inset:0;border-radius:inherit;opacity:0;pointer-events:none;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),var(--accent-soft),transparent 65%);transition:opacity .3s}
+.edu-card:hover::after,.cert-card:hover::after,.achievement-card:hover::after,.testimonial-card:hover::after,.audience-card:hover::after,.timeline-card:hover::after{opacity:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.fade-up,.fade-left,.fade-right,.scale-in{opacity:1!important;transform:none!important}}

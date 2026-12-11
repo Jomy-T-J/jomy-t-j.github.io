@@ -1,25 +1,19 @@
-/* jomy.css - page-specific additions */
-.hero-kicker{letter-spacing:.02em}
-.metric-card .metric-value{color:var(--color-gold)}
-.cert-card--new{border-color:rgba(201,168,76,.45)}
-.cert-new{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-gold);background:var(--color-gold);border-radius:999px;padding:3px 10px}
-.testimonial-linkedin{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--color-gold);font-weight:600}
-.testimonial-linkedin:hover{color:var(--color-gold-light)}
-.cert-card .testimonial-linkedin{margin-top:auto}
-.testi-note{font-size:.9rem;color:var(--color-muted);max-width:760px;margin-bottom:40px;padding:14px 18px;border-left:3px solid var(--color-gold);background:rgba(201,168,76,.05);border-radius:0 var(--radius) var(--radius) 0}
-.testi-block{margin-bottom:56px}
-.testi-sub{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-gold);margin-bottom:4px}
-.testi-title{font-family:var(--font-display);font-size:1.3rem;font-weight:600;margin-bottom:20px}
-.testimonial-card{padding:28px;display:flex;flex-direction:column;gap:16px}
-.testimonial-quote-icon{color:var(--color-gold);font-size:1.6rem;opacity:.6}
-.testimonial-preview{color:var(--color-muted);font-size:.94rem;line-height:1.85;font-style:italic;flex:1}
-.testimonial-footer{border-top:1px solid var(--color-border);padding-top:14px;display:flex;flex-direction:column;gap:4px}
-.testimonial-name{font-family:var(--font-display);font-weight:600}
-.testimonial-role{font-size:.8rem;color:var(--color-gold)}
-.testimonial-shot{padding:12px;align-items:center;justify-content:center}
-.testimonial-shot img{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:10px}
-.writing-stack{display:flex;flex-direction:column;gap:24px;max-width:880px}
-.writing-title{font-family:var(--font-display);font-size:1.1rem;font-weight:600;line-height:1.45;margin-bottom:8px}
-.writing-meta{font-size:.88rem;color:var(--color-muted);line-height:1.7}
-.writing-links{margin-top:16px}
-.res-card .res-format-badge+.res-format-badge{opacity:.85}
+/* jomy.css - page specifics */
+.cert-card--new{border-color:var(--accent-line)}
+.cert-new{font-family:var(--mono);font-size:.66rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:3px 11px}
+.testimonial-linkedin{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600;color:var(--accent)}.testimonial-linkedin:hover{text-decoration:underline}
+.cert-card .testimonial-linkedin{margin-top:auto;padding-top:6px}
+.testi-note{max-width:780px;margin-bottom:44px;padding:16px 20px;font-size:.92rem;color:var(--muted);border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0}
+.testi-block{margin-bottom:60px}
+.testi-sub{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.testi-title{font-size:1.4rem;margin-bottom:22px}
+.testimonial-card{padding:30px;display:flex;flex-direction:column;gap:18px}
+.testimonial-quote-icon{font-size:1.5rem;color:var(--accent);opacity:.7}
+.testimonial-preview{flex:1;font-family:var(--serif);font-style:italic;font-size:1.05rem;line-height:1.8;color:var(--text)}
+.testimonial-footer{display:flex;flex-direction:column;gap:3px;border-top:1px solid var(--border);padding-top:14px}
+.testimonial-name{font-weight:600}.testimonial-role{font-size:.8rem;color:var(--muted)}
+.testimonial-shot{padding:14px;align-items:center;justify-content:center;background:var(--surface-2)}
+.testimonial-shot img{width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:12px}
+.writing-stack{display:flex;flex-direction:column;gap:24px;max-width:900px}
+.writing-title{font-size:1.2rem;line-height:1.45;margin-bottom:10px}
+.writing-meta{font-size:.92rem;color:var(--muted);line-height:1.75}.writing-links{margin-top:16px}
